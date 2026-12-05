@@ -247,6 +247,6 @@ export const contacts = [
   { icon: 'phone', label: 'Phone', val: '+91 9597292413', href: 'tel:9597292413' },
   { icon: 'email', label: 'Email', val: 'sunilkumarofficial57@gmail.com', href: 'mailto:sunilkumarofficial57@gmail.com' },
   { icon: 'linkedin', label: 'LinkedIn', val: 's-sunil-kumar-058804239', href: 'https://linkedin.com/in/s-sunil-kumar-058804239' },
-  { icon: 'github', label: 'GitHub', val: 'sk052002', href: 'https://github.com/sk052002' },
+  { icon: 'github', label: 'GitHub', val: 'sunilkumar-0507', href: 'https://github.com/sunilkumar-0507' },
   { icon: 'location', label: 'Location', val: 'Tamil Nadu, India', href: '' },
 ]
